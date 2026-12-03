@@ -34,17 +34,21 @@ ul{list-style:none}
 /* ---------- Navbar ---------- */
 .navbar{position:fixed;top:0;left:0;width:100%;z-index:50;padding-block:1.5rem;background:linear-gradient(to bottom,rgba(0,0,0,.6),transparent);transition:all .4s ease-in-out}
 .navbar.is-scrolled{padding-block:.75rem;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);box-shadow:0 10px 15px -3px rgba(0,0,0,.1)}
-.nav-row{display:flex;align-items:center;justify-content:space-between}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .brand{font-size:1.125rem;font-weight:700;letter-spacing:-.02em;text-transform:uppercase;color:#fff;text-shadow:0 4px 4px rgba(0,0,0,.15);transition:color .3s}
 .navbar.is-scrolled .brand{color:var(--slate-900);text-shadow:none}
-.nav-links{display:none;align-items:center;gap:2rem}
-.nav-link{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:rgba(255,255,255,.9);text-shadow:0 2px 3px rgba(0,0,0,.15);transition:color .3s}
+.nav-links{display:none;align-items:center;gap:1.5rem}
+.nav-link{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:rgba(255,255,255,.9);text-shadow:0 2px 3px rgba(0,0,0,.15);transition:color .3s;white-space:nowrap}
 .navbar.is-scrolled .nav-link{color:var(--slate-800);text-shadow:none}
 .nav-link:hover{color:var(--amber-500)}
-.btn-whatsapp{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.5rem;border-radius:999px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;background:#fff;color:var(--slate-900);box-shadow:0 10px 15px -3px rgba(255,255,255,.2);transition:all .3s}
+.btn-lang{display:inline-flex;align-items:center;gap:.35rem;padding:.5rem .9rem;border-radius:999px;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;border:1px solid rgba(255,255,255,.55);background:rgba(15,23,43,.45);color:#fff;backdrop-filter:blur(6px);transition:all .25s ease;white-space:nowrap}
+.btn-lang:hover{border-color:var(--amber-400);color:var(--amber-300)}
+.navbar.is-scrolled .btn-lang{background:var(--slate-100);color:var(--slate-900);border-color:var(--gray-300)}
+.navbar.is-scrolled .btn-lang:hover{border-color:var(--amber-500);color:var(--amber-600)}
+.btn-whatsapp{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.5rem;border-radius:999px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;background:#fff;color:var(--slate-900);box-shadow:0 10px 15px -3px rgba(255,255,255,.2);transition:all .3s;white-space:nowrap}
 .navbar.is-scrolled .btn-whatsapp{background:var(--green-500);color:#fff;box-shadow:0 10px 15px -3px rgba(34,197,94,.2)}
 .btn-whatsapp:hover{transform:translateY(-2px)}
-.nav-mobile-only{display:flex;align-items:center;gap:1rem}
+.nav-mobile-only{display:flex;align-items:center;gap:.75rem}
 .whatsapp-round{display:inline-flex;padding:.6rem;border-radius:999px;background:#fff;color:var(--green-500);box-shadow:0 10px 15px -3px rgba(0,0,0,.15)}
 .navbar.is-scrolled .whatsapp-round{background:var(--green-500);color:#fff}
 .menu-toggle .icon{width:2rem;height:2rem;color:#fff}
@@ -58,15 +62,16 @@ ul{list-style:none}
 .mobile-link{padding-block:.5rem;font-weight:700;color:var(--slate-800);text-transform:uppercase;letter-spacing:.2em;font-size:.85rem;border-bottom:1px solid var(--gray-100)}
 .mobile-link:last-of-type{border-bottom:0}
 .mobile-link:hover{color:var(--amber-600)}
+.mobile-lang-btn{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;padding:.75rem 1.25rem;border-radius:.75rem;background:var(--slate-100);color:var(--slate-900);border:1px solid var(--gray-200);font-weight:700;text-transform:uppercase;letter-spacing:.15em;font-size:.75rem}
 .mobile-whatsapp{display:flex;justify-content:center;align-items:center;gap:.75rem;padding:1rem 1.5rem;background:var(--green-500);color:#fff;border-radius:.75rem;box-shadow:0 10px 15px -3px rgba(0,0,0,.15);text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;font-weight:700}
 @media (min-width:64rem){.nav-links{display:flex}.nav-mobile-only{display:none}}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;min-height:600px;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff}
-.hero-logo{position:absolute;top:5.5rem;left:1.25rem;z-index:15;width:5.5rem;border-radius:.75rem;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.4);border:1px solid rgba(249,156,0,.35)}
+.hero-logo{position:absolute;top:5.5rem;left:1.25rem;z-index:15;width:7.7rem;border-radius:.75rem;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.4);border:1px solid rgba(249,156,0,.35)}
 .hero-logo img{width:100%;height:100%;display:block}
-@media (min-width:40rem){.hero-logo{top:6.5rem;left:1.5rem;width:6.5rem}}
-@media (min-width:64rem){.hero-logo{top:7.5rem;left:2rem;width:7.5rem}}
+@media (min-width:40rem){.hero-logo{top:6.5rem;left:1.5rem;width:9.1rem}}
+@media (min-width:64rem){.hero-logo{top:7.5rem;left:2rem;width:10.5rem}}
 .hero-bg{position:absolute;inset:0;z-index:0}
 .hero-bg img{width:100%;height:100%;object-fit:cover}
 .hero-bg::after{content:"";position:absolute;inset:0;background:rgba(15,23,43,.6);mix-blend-mode:multiply}
@@ -218,8 +223,8 @@ footer{background:var(--slate-950);color:#fff;padding-top:4rem;padding-bottom:2r
 .footer-logos{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-bottom:1.5rem}
 .footer-logos .footer-logo{height:5rem;width:auto;border-radius:.5rem;background:rgba(255,255,255,.05);padding:.25rem;margin-bottom:0}
 @media (min-width:40rem){.footer-logos .footer-logo{height:6rem}}
-.social-row{display:flex;gap:1rem}
-.social-row a{color:var(--gray-400)}
+.social-row{display:flex;flex-wrap:wrap;gap:1rem}
+.social-row a{color:var(--gray-400);transition:color .2s}
 .social-row a:hover{color:var(--amber-500)}
 .footer-grid h4{font-family:"Lato",sans-serif;font-size:1.125rem;font-weight:700;color:var(--amber-500);margin-bottom:1.5rem}
 .footer-grid ul{display:grid;gap:.75rem;color:var(--gray-400)}
@@ -294,17 +299,19 @@ footer{background:var(--slate-950);color:#fff;padding-top:4rem;padding-bottom:2r
     <div class="nav-row">
       <a href="#home" class="brand">Bouton Real Estate</a>
       <div class="nav-links">
-        <a href="#home" class="nav-link">Inicio</a>
-        <a href="#services" class="nav-link">Servicios</a>
-        <a href="#about" class="nav-link">Sobre Nosotros</a>
-        <a href="#features" class="nav-link">Por Qué Elegirnos</a>
-        <a href="#contact" class="nav-link">Contacto</a>
+        <a href="#home" class="nav-link" data-i18n="nav_home">Inicio</a>
+        <a href="#services" class="nav-link" data-i18n="nav_services">Servicios</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">Sobre Nosotros</a>
+        <a href="#features" class="nav-link" data-i18n="nav_features">Por Qué Elegirnos</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contacto</a>
+        <button type="button" class="btn-lang" id="langToggle" aria-label="Switch language to English">EN</button>
         <a href="https://wa.me/12147668878" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
           <svg class="icon" style="width:1rem;height:1rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
           WhatsApp
         </a>
       </div>
       <div class="nav-mobile-only">
+        <button type="button" class="btn-lang" id="langToggleMobile" aria-label="Switch language to English">EN</button>
         <a href="https://wa.me/12147668878" target="_blank" rel="noopener noreferrer" class="whatsapp-round" aria-label="WhatsApp">
           <svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
         </a>
@@ -317,14 +324,15 @@ footer{background:var(--slate-950);color:#fff;padding-top:4rem;padding-bottom:2r
   </div>
   <div class="mobile-menu">
     <div class="mobile-menu-inner">
-      <a href="#home" class="mobile-link">Inicio</a>
-      <a href="#services" class="mobile-link">Servicios</a>
-      <a href="#about" class="mobile-link">Sobre Nosotros</a>
-      <a href="#features" class="mobile-link">Por Qué Elegirnos</a>
-      <a href="#contact" class="mobile-link">Contacto</a>
+      <a href="#home" class="mobile-link" data-i18n="nav_home">Inicio</a>
+      <a href="#services" class="mobile-link" data-i18n="nav_services">Servicios</a>
+      <a href="#about" class="mobile-link" data-i18n="nav_about">Sobre Nosotros</a>
+      <a href="#features" class="mobile-link" data-i18n="nav_features">Por Qué Elegirnos</a>
+      <a href="#contact" class="mobile-link" data-i18n="nav_contact">Contacto</a>
+      <button type="button" class="mobile-lang-btn" id="langToggleDrawer" data-i18n="mobile_lang">Cambiar a Inglés (EN)</button>
       <a href="https://wa.me/12147668878" target="_blank" rel="noopener noreferrer" class="mobile-whatsapp">
         <svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
-        WhatsApp: 214-766-8878
+        <span data-i18n="mobile_wa">WhatsApp: 214-766-8878</span>
       </a>
     </div>
   </div>
@@ -336,13 +344,13 @@ footer{background:var(--slate-950);color:#fff;padding-top:4rem;padding-bottom:2r
     <img src="https://lh3.googleusercontent.com/pw/AP1GczOezET3OkAjNAVlvgdtaPfEtKaxo6vGN9CjU4DbOJtVUOjbPD3TGHMa76zuJvHvRwzruqn4kpOpJA9wrovNc-DslpXK5i0bNQ9mCGSMtRrDsPYuNFDtRl3HsKdzN1gjY-SeIvJkhEH1fbOO8m9Yw5xe7Q=w917-h917-s-no-gm?authuser=0" alt="Bouton Real Estate" />
   </div>
   <div class="hero-bg">
-    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Casa de lujo" loading="eager" />
+    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Casa de lujo" data-i18n-alt="hero_img_alt" loading="eager" />
   </div>
   <div class="hero-content">
-    <span class="eyebrow">20 años de experiencia</span>
-    <h1>Hacer realidad el sueño Americano<br /><span class="accent">de ser dueño de su casa</span></h1>
-    <p>Bouton Real Estate le ofrece un servicio integral de Bienes Raíces y Financiamiento. Honestidad, integridad y un trato familiar para asegurar su futuro en Texas y Florida.</p>
-    <a href="https://wa.me/12147668878" class="btn-cta">Contáctanos Hoy</a>
+    <span class="eyebrow" data-i18n="hero_eyebrow">20 años de experiencia</span>
+    <h1 data-i18n-html="hero_title">Hacer realidad el sueño Americano<br /><span class="accent">de ser dueño de su casa</span></h1>
+    <p data-i18n="hero_desc">Bouton Real Estate le ofrece un servicio integral de Bienes Raíces y Financiamiento. Honestidad, integridad y un trato familiar para asegurar su futuro en Texas y Florida.</p>
+    <a href="https://wa.me/12147668878" class="btn-cta" data-i18n="hero_cta">Contáctanos Hoy</a>
   </div>
   <div class="scroll-cue" aria-hidden="true">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
@@ -353,30 +361,30 @@ footer{background:var(--slate-950);color:#fff;padding-top:4rem;padding-bottom:2r
 <section class="services" id="services">
   <div class="container">
     <div class="section-head">
-      <h2>Nuestros Servicios</h2>
+      <h2 data-i18n="services_title">Nuestros Servicios</h2>
       <div class="rule"></div>
-      <p>Soluciones integrales para todas sus necesidades inmobiliarias. Desde la búsqueda de su hogar ideal hasta el financiamiento y cierre.</p>
+      <p data-i18n="services_subtitle">Soluciones integrales para todas sus necesidades inmobiliarias. Desde la búsqueda de su hogar ideal hasta el financiamiento y cierre.</p>
     </div>
     <div class="services-grid">
       <div class="service-card">
         <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
-        <h3>Compra y Venta</h3>
-        <p>Asesoría total en la compra y venta de casas y negocios. Guiamos todo el proceso de la mano.</p>
+        <h3 data-i18n="srv1_title">Compra y Venta</h3>
+        <p data-i18n="srv1_desc">Asesoría total en la compra y venta de casas y negocios. Guiamos todo el proceso de la mano.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></div>
-        <h3>Financiamiento</h3>
-        <p>Oficial de préstamos hipotecarios (Loan Officer). Aprobaciones rápidas y programas para primeros compradores.</p>
+        <h3 data-i18n="srv2_title">Financiamiento</h3>
+        <p data-i18n="srv2_desc">Oficial de préstamos hipotecarios (Loan Officer). Aprobaciones rápidas y programas para primeros compradores.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
-        <h3>Reparación de Crédito</h3>
-        <p>Asesoría especializada para arreglar su crédito enfocado exclusivamente en la compra de su casa.</p>
+        <h3 data-i18n="srv3_title">Reparación de Crédito</h3>
+        <p data-i18n="srv3_desc">Asesoría especializada para arreglar su crédito enfocado exclusivamente en la compra de su casa.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <h3>Reubicación</h3>
-        <p>Especialistas en clientes de California y México que buscan la seguridad y economía de Texas y Florida.</p>
+        <h3 data-i18n="srv4_title">Reubicación</h3>
+        <p data-i18n="srv4_desc">Especialistas en clientes de California y México que buscan la seguridad y economía de Texas y Florida.</p>
       </div>
     </div>
   </div>
@@ -388,21 +396,21 @@ footer{background:var(--slate-950);color:#fff;padding-top:4rem;padding-bottom:2r
     <div class="about-inner">
       <div class="about-media">
         <div class="backdrop"></div>
-        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1073&q=80" alt="Profesional de bienes raíces" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1073&q=80" alt="Profesional de bienes raíces" data-i18n-alt="about_img_alt" loading="lazy" />
         <div class="mission-card">
-          <p>Misión</p>
-          <p>&ldquo;Simplificar el proceso y dar el mejor servicio posible negociando para obtener mejores resultados.&rdquo;</p>
+          <p data-i18n="mission_label">Misión</p>
+          <p data-i18n="mission_quote">"Simplificar el proceso y dar el mejor servicio posible negociando para obtener mejores resultados."</p>
         </div>
       </div>
       <div class="about-copy">
-        <p class="eyebrow-plain">Sobre Bouton Real Estate</p>
-        <h2>Más que agentes, somos <span class="accent">su Familia</span> en bienes raíces.</h2>
-        <p>Con más de 20 años de experiencia, Angelo Bouton ha ayudado a innumerables familias a encontrar su hogar. Nos diferenciamos por ofrecer un servicio personalizado donde actuamos como <strong>Realtor y Oficial de Préstamos</strong> simultáneamente.</p>
+        <p class="eyebrow-plain" data-i18n="about_eyebrow">Sobre Bouton Real Estate</p>
+        <h2 data-i18n-html="about_title">Más que agentes, somos <span class="accent">su Familia</span> en bienes raíces.</h2>
+        <p data-i18n-html="about_desc">Con más de 20 años de experiencia, Angelo Bouton ha ayudado a innumerables familias a encontrar su hogar. Nos diferenciamos por ofrecer un servicio personalizado donde actuamos como <strong>Realtor y Oficial de Préstamos</strong> simultáneamente.</p>
         <div class="about-features">
-          <div class="about-feature"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><h4>Servicio 2 en 1</h4><p>Atención de Realtor y Loan Officer al mismo tiempo. No necesita buscar financiamiento por separado.</p></div></div>
-          <div class="about-feature"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><h4>Disponibilidad 24/7</h4><p>Trabajamos los 7 días de la semana, incluyendo fines de semana y días festivos, con horarios flexibles para adaptarnos a tus necesidades.</p></div></div>
-          <div class="about-feature"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><h4>Resultados Rápidos</h4><p>Resultados y aprobaciones para compra de casa a veces en cuestión de minutos.</p></div></div>
-          <div class="about-feature"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><h4>Trato Familiar</h4><p>Honestidad e integridad. Queremos que se sienta como en familia durante todo el proceso.</p></div></div>
+          <div class="about-feature"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><h4 data-i18n="af1_title">Servicio 2 en 1</h4><p data-i18n="af1_desc">Atención de Realtor y Loan Officer al mismo tiempo. No necesita buscar financiamiento por separado.</p></div></div>
+          <div class="about-feature"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><h4 data-i18n="af2_title">Disponibilidad 24/7</h4><p data-i18n="af2_desc">Trabajamos los 7 días de la semana, incluyendo fines de semana y días festivos, con horarios flexibles para adaptarnos a tus necesidades.</p></div></div>
+          <div class="about-feature"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><h4 data-i18n="af3_title">Resultados Rápidos</h4><p data-i18n="af3_desc">Resultados y aprobaciones para compra de casa a veces en cuestión de minutos.</p></div></div>
+          <div class="about-feature"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><h4 data-i18n="af4_title">Trato Familiar</h4><p data-i18n="af4_desc">Honestidad e integridad. Queremos que se sienta como en familia durante todo el proceso.</p></div></div>
         </div>
       </div>
     </div>
@@ -417,28 +425,26 @@ footer{background:var(--slate-950);color:#fff;padding-top:4rem;padding-bottom:2r
   <div class="container">
     <div class="features-inner">
       <div>
-        <h2>¿Por qué elegir Bouton Real Estate?</h2>
-        <p>Entendemos que comprar una casa es una de las decisiones más importantes de su vida. Por eso, eliminamos las barreras tradicionales del mercado.</p>
+        <h2 data-i18n="feat_title">¿Por qué elegir Bouton Real Estate?</h2>
+        <p data-i18n="feat_desc">Entendemos que comprar una casa es una de las decisiones más importantes de su vida. Por eso, eliminamos las barreras tradicionales del mercado.</p>
         <div class="why-list">
           <div class="why-item">
             <div class="why-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
-            <div><h3>Seguridad y Confianza</h3><p>Texas ofrece bajos índices de criminalidad y es un
-estado con muchas oportunidades. Es un lugar limpio, seguro y con una gran oferta de empleo.</p></div>
+            <div><h3 data-i18n="why1_title">Seguridad y Confianza</h3><p data-i18n="why1_desc">Texas ofrece bajos índices de criminalidad y es un estado con muchas oportunidades. Es un lugar limpio, seguro y con una gran oferta de empleo.</p></div>
           </div>
           <div class="why-item">
             <div class="why-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-            <div><h3>Rapidez en Trámites</h3><p>Tramitamos, simplificamos y acompañamos todo el proceso de
-compra y/o venta de su propiedad, de principio a fin.</p></div>
+            <div><h3 data-i18n="why2_title">Rapidez en Trámites</h3><p data-i18n="why2_desc">Tramitamos, simplificamos y acompañamos todo el proceso de compra y/o venta de su propiedad, de principio a fin.</p></div>
           </div>
           <div class="why-item">
             <div class="why-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08v0c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/><path d="m18 15-2-2"/><path d="m15 18-2-2"/></svg></div>
-            <div><h3>Apoyo a la Comunidad</h3><p>Programas especiales para primeros compradores y asesoría para la comunidad.</p></div>
+            <div><h3 data-i18n="why3_title">Apoyo a la Comunidad</h3><p data-i18n="why3_desc">Programas especiales para primeros compradores y asesoría para la comunidad.</p></div>
           </div>
         </div>
       </div>
 
       <div class="testimonial-card">
-        <h3>Testimonios</h3>
+        <h3 data-i18n="test_title">Testimonios</h3>
         <div class="testimonial">
           <div class="stars">
             <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
@@ -447,8 +453,8 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
             <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
             <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
           </div>
-          <p class="quote">&ldquo;Excelente servicio, nos ayudaron con el préstamo y la casa al mismo tiempo. Muy recomendado para gente que viene de fuera.&rdquo;</p>
-          <p class="author">- Familia Rodriguez</p>
+          <p class="quote" data-i18n="test1_quote">"Quiero agradecer a nuestro realtor angelo bouton y a su equipo  por siempre estar con nosotros , por aconsejarnos, porque siempre en cada duda que tuvimos siempre estuvieron ahí para ayudarnos y darnos tranquilidad, de verdad estamos muy agradecidos por habernos ayudado a hacer nuestro sueño realidad."</p>
+          <p class="author" data-i18n="test1_author">- Luis Vargas</p>
         </div>
         <div class="testimonial">
           <div class="stars">
@@ -458,8 +464,8 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
             <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
             <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
           </div>
-          <p class="quote">&ldquo;Angelo nos atendió un domingo por la tarde cuando nadie más contestaba. Gracias a él tenemos nuestra casa en Dallas.&rdquo;</p>
-          <p class="author">- Carlos M.</p>
+          <p class="quote" data-i18n="test2_quote">"Muy agradecidos con Angelo por su gran trato y disponibilidad en todo momento. Hizo que la comunicación fuera muy sencilla, entendió exactamente lo que buscábamos para nuestra familia y logró que todo el proceso de compra fuera sumamente rápido."</p>
+          <p class="author">- Omar C.</p>
         </div>
       </div>
     </div>
@@ -470,8 +476,8 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
 <section class="contact" id="contact">
   <div class="container">
     <div class="contact-head">
-      <h2>Contáctanos</h2>
-      <p>¿Listo para dar el siguiente paso? Estamos disponibles para ayudarte a comprar, vender, financiar y refinanciar.</p>
+      <h2 data-i18n="contact_title">Contáctanos</h2>
+      <p data-i18n="contact_desc">¿Listo para dar el siguiente paso? Estamos disponibles para ayudarte a comprar, vender, financiar y refinanciar.</p>
     </div>
 
     <div class="contact-layout">
@@ -482,8 +488,8 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
         <div class="contact-blob bl" aria-hidden="true"></div>
 
         <div class="contact-card-head">
-          <h3>Información de Contacto</h3>
-          <p>Estamos aquí para servirle</p>
+          <h3 data-i18n="cinfo_title">Información de Contacto</h3>
+          <p data-i18n="cinfo_sub">Estamos aquí para servirle</p>
         </div>
 
         <div class="contact-grid">
@@ -492,14 +498,14 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
               <div class="icon-wrap">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               </div>
-              <div><p class="label">Dirección</p><p class="value">5220 Spring Valley Rd, Dallas TX 75254</p></div>
+              <div><p class="label" data-i18n="cinfo_addr_label">Dirección</p><p class="value">5220 Spring Valley Rd, Dallas TX 75254</p></div>
             </div>
 
             <div class="contact-item">
               <div class="icon-wrap">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               </div>
-              <div><p class="label">Teléfono</p><a class="value" href="https://wa.me/12147668878" target="_blank" rel="noopener noreferrer">214-766-8878</a></div>
+              <div><p class="label" data-i18n="cinfo_phone_label">Teléfono</p><a class="value" href="https://wa.me/12147668878" target="_blank" rel="noopener noreferrer">214-766-8878</a></div>
             </div>
           </div>
 
@@ -508,26 +514,26 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
               <div class="icon-wrap">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               </div>
-              <div><p class="label">Email</p><a class="value" href="mailto:angelobouton@gmail.com" style="word-break:break-all;">angelobouton@gmail.com</a></div>
+              <div><p class="label" data-i18n="cinfo_email_label">Email</p><a class="value" href="mailto:angelobouton@gmail.com" style="word-break:break-all;">angelobouton@gmail.com</a></div>
             </div>
 
             <div class="contact-item">
               <div class="icon-wrap">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               </div>
-              <div><p class="label">Horario</p><p class="value">Lunes a Domingo</p><p style="font-size:.85rem;color:var(--gray-400);">7:00 AM - 12:00 AM</p></div>
+              <div><p class="label" data-i18n="cinfo_hours_label">Horario</p><p class="value" data-i18n="cinfo_days">Lunes a Domingo</p><p style="font-size:.85rem;color:var(--gray-400);">7:00 AM - 12:00 AM</p></div>
             </div>
           </div>
         </div>
 
-        <p class="contact-quote">&ldquo;También atendemos Sábados, Domingos y Festivos.&rdquo;</p>
+        <p class="contact-quote" data-i18n="cinfo_quote">"También atendemos Sábados, Domingos y Festivos."</p>
       </div>
 
       <!-- Contact form -->
       <div class="contact-form-card">
         <div class="contact-form-head">
-          <h3>Solicita Información</h3>
-          <p>Déjanos tus datos y nos pondremos en contacto contigo.</p>
+          <h3 data-i18n="form_title">Solicita Información</h3>
+          <p data-i18n="form_sub">Déjanos tus datos y nos pondremos en contacto contigo.</p>
         </div>
 
         <form class="contact-form" id="boutonContactForm" action="https://api.web3forms.com/submit" method="POST">
@@ -543,23 +549,23 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
           <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
 
           <div class="form-field">
-            <label for="fullName">Full name</label>
-            <input type="text" id="fullName" name="Full Name" placeholder="Your full name" autocomplete="name" required />
+            <label for="fullName" data-i18n="lbl_name">Full name</label>
+            <input type="text" id="fullName" name="Full Name" placeholder="Your full name" data-i18n-placeholder="ph_name" autocomplete="name" required />
           </div>
 
           <div class="form-field">
-            <label for="emailAddress">Email address</label>
-            <input type="email" id="emailAddress" name="Email Address" placeholder="you@example.com" autocomplete="email" required />
+            <label for="emailAddress" data-i18n="lbl_email">Email address</label>
+            <input type="email" id="emailAddress" name="Email Address" placeholder="you@example.com" data-i18n-placeholder="ph_email" autocomplete="email" required />
           </div>
 
           <div class="form-field">
-            <label for="phoneNumber">Phone number</label>
-            <input type="tel" id="phoneNumber" name="Phone Number" placeholder="214-555-1234" autocomplete="tel" inputmode="tel" required />
+            <label for="phoneNumber" data-i18n="lbl_phone">Phone number</label>
+            <input type="tel" id="phoneNumber" name="Phone Number" placeholder="214-555-1234" data-i18n-placeholder="ph_phone" autocomplete="tel" inputmode="tel" required />
           </div>
 
           <div class="form-consent">
             <input type="checkbox" id="smsConsent" name="SMS Consent" value="I agree to receive text messages from Bouton Real Estate as described in the consent notice." required />
-            <label for="smsConsent">
+            <label for="smsConsent" data-i18n="lbl_consent">
               I agree to receive text messages from Bouton Real Estate, including appointment
               reminders, property updates, marketing messages, and occasional promotional offers.
               Message frequency varies. Message and data rates may apply. Consent is not a condition
@@ -570,7 +576,7 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
             </label>
           </div>
 
-          <button type="submit" class="form-submit" id="formSubmitButton" disabled>Submit</button>
+          <button type="submit" class="form-submit" id="formSubmitButton" data-i18n="btn_submit" disabled>Submit</button>
 
           <div id="formResult" class="form-result" role="alert" aria-live="polite"></div>
         </form>
@@ -585,44 +591,55 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
   <div class="container">
     <div class="footer-grid">
       <div>
-  <div class="footer-logos">
-<img class="footer-logo" src="https://lh3.googleusercontent.com/pw/AP1GczO-DQM1NvziPViMtaSzdzOFNWbY0-9DN0Ehd8K2fXxSh-MC3F-qWMUmZLMZjv696Ji3v570bxpH1rF3W4cQv3JgGP9BTEyzTBGUhMGKtrQs0H1G-7mvOfp1lDhMj24mNNOCarmwiVAvtnRM_CZp3lRz5Q=w857-h917-s-no-gm" alt="Bouton Real Estate" loading="lazy" />
-<img class="footer-logo" src="https://lh3.googleusercontent.com/pw/AP1GczOCVBkbtgNzISvofd_89PN9MtbAfyRuxgONmU5nb8_6BOWZBQjX3Z0MBoyP3dmePS_jiSJH5YCrimEpiJTfN12_0r6l7D1Suc_faht2By9hwT_2WlIc7wi8eZNRwCQOUBi4EJ8x-0mZUz6avzogQnajvQ=w600-h600-s-no-gm" alt="Bouton Real Estate" loading="lazy" />
-  </div>
+        <div class="footer-logos">
+          <img class="footer-logo" src="https://lh3.googleusercontent.com/pw/AP1GczO-DQM1NvziPViMtaSzdzOFNWbY0-9DN0Ehd8K2fXxSh-MC3F-qWMUmZLMZjv696Ji3v570bxpH1rF3W4cQv3JgGP9BTEyzTBGUhMGKtrQs0H1G-7mvOfp1lDhMj24mNNOCarmwiVAvtnRM_CZp3lRz5Q=w857-h917-s-no-gm" alt="Bouton Real Estate" loading="lazy" />
+          <img class="footer-logo" src="https://lh3.googleusercontent.com/pw/AP1GczOCVBkbtgNzISvofd_89PN9MtbAfyRuxgONmU5nb8_6BOWZBQjX3Z0MBoyP3dmePS_jiSJH5YCrimEpiJTfN12_0r6l7D1Suc_faht2By9hwT_2WlIc7wi8eZNRwCQOUBi4EJ8x-0mZUz6avzogQnajvQ=w600-h600-s-no-gm" alt="Bouton Real Estate" loading="lazy" />
+        </div>
 
-        <p>Haciendo realidad el sueño de ser dueño de su casa con honestidad, integridad y profesionalismo.</p>
+        <p data-i18n="footer_desc">Haciendo realidad el sueño de ser dueño de su casa con honestidad, integridad y profesionalismo.</p>
         <div class="social-row">
-          <a href="#" aria-label="Facebook"><svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
-          <a href="#" aria-label="LinkedIn"><svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
-          <a href="#" aria-label="Twitter"><svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100086537868902" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@boutonrealtor?_r=1&_t=ZP-9BcpLsVrh8g" target="_blank" rel="noopener noreferrer" aria-label="TikTok @boutonrealtor" title="TikTok (@boutonrealtor)">
+            <svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@angelobouton5239/featured" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+            <svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/angelo.bouton?hvrq=Z2h6czgxODc5a2Jl" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/angelobouton" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
         </div>
       </div>
 
       <div>
-        <h4>Enlaces Rápidos</h4>
+        <h4 data-i18n="fcol1_title">Enlaces Rápidos</h4>
         <ul>
-          <li><a href="#home">Inicio</a></li>
-          <li><a href="#services">Servicios</a></li>
-          <li><a href="#about">Sobre Nosotros</a></li>
-          <li><a href="#features">Por Qué Elegirnos</a></li>
-          <li><a href="#contact">Contacto</a></li>
+          <li><a href="#home" data-i18n="nav_home">Inicio</a></li>
+          <li><a href="#services" data-i18n="nav_services">Servicios</a></li>
+          <li><a href="#about" data-i18n="nav_about">Sobre Nosotros</a></li>
+          <li><a href="#features" data-i18n="nav_features">Por Qué Elegirnos</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contacto</a></li>
         </ul>
       </div>
 
       <div>
-        <h4>Servicios</h4>
+        <h4 data-i18n="fcol2_title">Servicios</h4>
         <ul>
-          <li>Compra de Casas</li>
-          <li>Venta de Propiedades</li>
-          <li>Préstamos Hipotecarios</li>
-          <li>Reparación de Crédito</li>
-          <li>Reubicación (CA/MX to TX)</li>
+          <li data-i18n="fsrv1">Compra de Casas</li>
+          <li data-i18n="fsrv2">Venta de Propiedades</li>
+          <li data-i18n="fsrv3">Préstamos Hipotecarios</li>
+          <li data-i18n="fsrv4">Reparación de Crédito</li>
+          <li data-i18n="fsrv5">Reubicación (CA/MX to TX)</li>
         </ul>
       </div>
 
       <div>
-        <h4>Contacto</h4>
+        <h4 data-i18n="fcol3_title">Contacto</h4>
         <ul>
           <li>5220 Spring Valley Rd, Dallas TX 75254</li>
           <li><a href="tel:214-766-8878">214-766-8878</a></li>
@@ -630,41 +647,41 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
         </ul>
       </div>
     </div>
-<div class="footer-legal">
-  <h4>Información legal</h4>
+    <div class="footer-legal">
+      <h4 data-i18n="legal_title">Información legal</h4>
 
-  <div class="footer-legal-links">
+      <div class="footer-legal-links">
 
-    <a
-      href="https://raularriaga.com/wp-content/uploads/2022/09/Texas-Real-Estate-Commission-Consumer-Protection-Notice.pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Texas Real Estate Commission Consumer Protection Notice
-    </a>
+        <a
+          href="https://raularriaga.com/wp-content/uploads/2022/09/Texas-Real-Estate-Commission-Consumer-Protection-Notice.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Texas Real Estate Commission Consumer Protection Notice
+        </a>
 
-    <span aria-hidden="true">|</span>
+        <span aria-hidden="true">|</span>
 
-    <a
-      href="https://raularriaga.com/wp-content/uploads/2022/09/IABS_TREC.pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Texas Real Estate Commission Information About Brokerage Services
-    </a>
+        <a
+          href="https://raularriaga.com/wp-content/uploads/2022/09/IABS_TREC.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Texas Real Estate Commission Information About Brokerage Services
+        </a>
 
-  </div>
-</div>
+      </div>
+    </div>
     <div class="footer-bottom">
-      <p>© <span id="year"></span> Bouton Real Estate. Todos los derechos reservados.</p>
+      <p data-i18n-html="copyright">© <span id="year"></span> Bouton Real Estate. Todos los derechos reservados.</p>
       <div class="equal-housing">
         <svg class="icon" style="width:1.25rem;height:1.25rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
         <span>Equal Housing Opportunity</span>
       </div>
     </div>
 
-    <p class="footer-fineprint">No discriminamos por motivos de raza, color, religión, sexo, discapacidad, estado familiar u origen nacional.</p>
-<p class="footer-fineprint">All information on this site is subject to change and should be independently verified.</p>
+    <p class="footer-fineprint" data-i18n="fineprint_es">No discriminamos por motivos de raza, color, religión, sexo, discapacidad, estado familiar u origen nacional.</p>
+    <p class="footer-fineprint">All information on this site is subject to change and should be independently verified.</p>
   </div>
 </footer>
 
@@ -695,25 +712,289 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
     });
   });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  var currentYear = new Date().getFullYear();
 
-  /* ================= CONTACT FORM ================= */
+  /* ================= I18N (ES / EN) ================= */
+  var translations = {
+    es: {
+      pageTitle: "Bouton Real Estate | Angelo Bouton",
+      metaDesc: "Bouton Real Estate: compra, venta y financiamiento de casas en Texas y Florida. Servicio de Realtor y Oficial de Préstamos en uno, con atención 24/7.",
+      toggleBtn: "EN",
+      toggleAria: "Switch language to English",
+      nav_home: "Inicio",
+      nav_services: "Servicios",
+      nav_about: "Sobre Nosotros",
+      nav_features: "Por Qué Elegirnos",
+      nav_contact: "Contacto",
+      mobile_lang: "Cambiar a Inglés (EN)",
+      mobile_wa: "WhatsApp: 214-766-8878",
+      hero_img_alt: "Casa de lujo",
+      hero_eyebrow: "20 años de experiencia",
+      hero_title: 'Hacer realidad el sueño Americano<br /><span class="accent">de ser dueño de su casa</span>',
+      hero_desc: "Bouton Real Estate le ofrece un servicio integral de Bienes Raíces y Financiamiento. Honestidad, integridad y un trato familiar para asegurar su futuro en Texas y Florida.",
+      hero_cta: "Contáctanos Hoy",
+      services_title: "Nuestros Servicios",
+      services_subtitle: "Soluciones integrales para todas sus necesidades inmobiliarias. Desde la búsqueda de su hogar ideal hasta el financiamiento y cierre.",
+      srv1_title: "Compra y Venta",
+      srv1_desc: "Asesoría total en la compra y venta de casas y negocios. Guiamos todo el proceso de la mano.",
+      srv2_title: "Financiamiento",
+      srv2_desc: "Oficial de préstamos hipotecarios (Loan Officer). Aprobaciones rápidas y programas para primeros compradores.",
+      srv3_title: "Reparación de Crédito",
+      srv3_desc: "Asesoría especializada para arreglar su crédito enfocado exclusivamente en la compra de su casa.",
+      srv4_title: "Reubicación",
+      srv4_desc: "Especialistas en clientes de California y México que buscan la seguridad y economía de Texas y Florida.",
+      about_img_alt: "Profesional de bienes raíces",
+      mission_label: "Misión",
+mission_quote: '"Simplificar el proceso y dar el mejor servicio posible negociando para obtener mejores resultados."',
+      about_eyebrow: "Sobre Bouton Real Estate",
+      about_title: 'Más que agentes, somos <span class="accent">su Familia</span> en bienes raíces.',
+      about_desc: "Con más de 20 años de experiencia, Angelo Bouton ha ayudado a innumerables familias a encontrar su hogar. Nos diferenciamos por ofrecer un servicio personalizado donde actuamos como <strong>Realtor y Oficial de Préstamos</strong> simultáneamente.",
+      af1_title: "Servicio 2 en 1",
+      af1_desc: "Atención de Realtor y Loan Officer al mismo tiempo. No necesita buscar financiamiento por separado.",
+      af2_title: "Disponibilidad 24/7",
+      af2_desc: "Trabajamos los 7 días de la semana, incluyendo fines de semana y días festivos, con horarios flexibles para adaptarnos a tus necesidades.",
+      af3_title: "Resultados Rápidos",
+      af3_desc: "Resultados y aprobaciones para compra de casa a veces en cuestión de minutos.",
+      af4_title: "Trato Familiar",
+      af4_desc: "Honestidad e integridad. Queremos que se sienta como en familia durante todo el proceso.",
+      feat_title: "¿Por qué elegir Bouton Real Estate?",
+      feat_desc: "Entendemos que comprar una casa es una de las decisiones más importantes de su vida. Por eso, eliminamos las barreras tradicionales del mercado.",
+      why1_title: "Seguridad y Confianza",
+      why1_desc: "Texas ofrece bajos índices de criminalidad y es un estado con muchas oportunidades. Es un lugar limpio, seguro y con una gran oferta de empleo.",
+      why2_title: "Rapidez en Trámites",
+      why2_desc: "Tramitamos, simplificamos y acompañamos todo el proceso de compra y/o venta de su propiedad, de principio a fin.",
+      why3_title: "Apoyo a la Comunidad",
+      why3_desc: "Programas especiales para primeros compradores y asesoría para la comunidad.",
+      test_title: "Testimonios",
+test1_quote: '"Quiero agradecer a nuestro realtor angelo bouton y a su equipo  por siempre estar con nosotros , por aconsejarnos, porque siempre en cada duda que tuvimos siempre estuvieron ahí para ayudarnos y darnos tranquilidad, de verdad estamos muy agradecidos por habernos ayudado a hacer nuestro sueño realidad."',
+      test1_author: "- Luis Vargas",
+test2_quote: '"Muy agradecidos con Angelo por su gran trato y disponibilidad en todo momento. Hizo que la comunicación fuera muy sencilla, entendió exactamente lo que buscábamos para nuestra familia y logró que todo el proceso de compra fuera sumamente rápido."',
+      contact_title: "Contáctanos",
+      contact_desc: "¿Listo para dar el siguiente paso? Estamos disponibles para ayudarte a comprar, vender, financiar y refinanciar.",
+      cinfo_title: "Información de Contacto",
+      cinfo_sub: "Estamos aquí para servirle",
+      cinfo_addr_label: "Dirección",
+      cinfo_phone_label: "Teléfono",
+      cinfo_email_label: "Email",
+      cinfo_hours_label: "Horario",
+      cinfo_days: "Lunes a Domingo",
+cinfo_quote: '"También atendemos Sábados, Domingos y Festivos."',
+      form_title: "Solicita Información",
+      form_sub: "Déjanos tus datos y nos pondremos en contacto contigo.",
+      lbl_name: "Nombre completo",
+      ph_name: "Tu nombre completo",
+      lbl_email: "Correo electrónico",
+      ph_email: "tu@correo.com",
+      lbl_phone: "Teléfono",
+      ph_phone: "214-555-1234",
+      lbl_consent: "Acepto recibir mensajes de texto de Bouton Real Estate, incluyendo recordatorios de citas, actualizaciones de propiedades, mensajes de marketing y ofertas promocionales ocasionales. La frecuencia de los mensajes varía. Pueden aplicar tarifas de mensajes y datos. El consentimiento no es una condición para comprar bienes o servicios. Puedes responder STOP en cualquier momento para cancelar la suscripción o HELP para asistencia al 214-766-8878. Al marcar esta casilla, otorgo mi consentimiento previo y expreso por escrito para recibir mensajes SMS de Bouton Real Estate en el número proporcionado.",
+      btn_submit: "Enviar",
+      btn_sending: "Enviando...",
+      msg_success: "¡Gracias! Tu mensaje ha sido enviado con éxito.",
+      msg_error_api: "Ocurrió un error. Por favor intenta de nuevo.",
+      msg_error_net: "No se pudo enviar tu mensaje. Por favor intenta más tarde.",
+      footer_desc: "Haciendo realidad el sueño de ser dueño de su casa con honestidad, integridad y profesionalismo.",
+      fcol1_title: "Enlaces Rápidos",
+      fcol2_title: "Servicios",
+      fsrv1: "Compra de Casas",
+      fsrv2: "Venta de Propiedades",
+      fsrv3: "Préstamos Hipotecarios",
+      fsrv4: "Reparación de Crédito",
+      fsrv5: "Reubicación (CA/MX to TX)",
+      fcol3_title: "Contacto",
+      legal_title: "Información legal",
+      copyright: '&copy; <span id="year"></span> Bouton Real Estate. Todos los derechos reservados.',
+      fineprint_es: "No discriminamos por motivos de raza, color, religión, sexo, discapacidad, estado familiar u origen nacional."
+    },
+en: {
+      pageTitle: "Bouton Real Estate | Angelo Bouton",
+      metaDesc: "Bouton Real Estate: buy, sell, and finance homes in Texas and Florida. Realtor and Loan Officer service in one, available 24/7.",
+      toggleBtn: "ES",
+      toggleAria: "Cambiar idioma a español",
+      nav_home: "Home",
+      nav_services: "Services",
+      nav_about: "About Us",
+      nav_features: "Why Choose Us",
+      nav_contact: "Contact",
+      mobile_lang: "Switch to Spanish (ES)",
+      mobile_wa: "WhatsApp: 214-766-8878",
+      hero_img_alt: "Luxury Home",
+      hero_eyebrow: "20 Years of Experience",
+      hero_title: 'Making the American Dream come true<br /><span class="accent">of owning your home</span>',
+      hero_desc: "Bouton Real Estate offers complete Real Estate and Financing services. Honesty, integrity, and family-first care to secure your future in Texas and Florida.",
+      hero_cta: "Contact Us Today",
+      services_title: "Our Services",
+      services_subtitle: "Comprehensive solutions for all your real estate needs. From finding your ideal home to financing and closing.",
+      srv1_title: "Buying & Selling",
+      srv1_desc: "Full guidance in buying and selling homes and businesses. We walk you through every step of the process.",
+      srv2_title: "Financing",
+      srv2_desc: "Licensed Loan Officer. Fast approvals and programs tailored for first-time homebuyers.",
+      srv3_title: "Credit Repair",
+      srv3_desc: "Specialized credit guidance focused specifically on preparing you to buy your home.",
+      srv4_title: "Relocation",
+      srv4_desc: "Specialists helping clients from California and Mexico relocate to the safety and economy of Texas and Florida.",
+      about_img_alt: "Real Estate Professional",
+      mission_label: "Mission",
+      mission_quote: '"Simplify the process and deliver the best possible service by negotiating for stronger results."',
+      about_eyebrow: "About Bouton Real Estate",
+      about_title: 'More than agents, we are <span class="accent">your Family</span> in real estate.',
+      about_desc: "With over 20 years of experience, Angelo Bouton has helped countless families find their home. We stand out by acting simultaneously as both your <strong>Realtor and Loan Officer</strong>.",
+      af1_title: "2-in-1 Service",
+      af1_desc: "Realtor and Loan Officer support under one roof. No need to shop for financing separately.",
+      af2_title: "24/7 Availability",
+      af2_desc: "We work 7 days a week, including weekends and holidays, with flexible hours to fit your schedule.",
+      af3_title: "Fast Results",
+      af3_desc: "Home purchase pre-approvals and results sometimes in a matter of minutes.",
+      af4_title: "Family Care",
+      af4_desc: "Honesty and integrity. We want you to feel like family throughout the entire journey.",
+      feat_title: "Why choose Bouton Real Estate?",
+      feat_desc: "We understand buying a home is one of life's biggest decisions. That is why we remove traditional market roadblocks.",
+      why1_title: "Safety & Trust",
+      why1_desc: "Texas offers low crime rates and abundant opportunity. It is clean, safe, and backed by strong job growth.",
+      why2_title: "Fast Processing",
+      why2_desc: "We streamline, coordinate, and guide the entire buying and/or selling process from start to finish.",
+      why3_title: "Community Support",
+      why3_desc: "Special first-time buyer programs and dedicated guidance for the community.",
+      test_title: "Testimonials",
+      test1_quote: '"I want to thank our realtor, Angelo Bouton, and his team for always being there for us and guiding us. Every time we had a question or doubt, they were always there to help and give us peace of mind. We are truly grateful for helping us make our dream come true."',
+      test1_author: "- Luis Vargas",
+      test2_quote: '"Very grateful to Angelo for his great care and constant availability. He made communication effortless, understood exactly what we were looking for, and made the entire home-buying process remarkably fast."',
+      contact_title: "Contact Us",
+      contact_desc: "Ready to take the next step? We are available to help you buy, sell, finance, and refinance.",
+      cinfo_title: "Contact Information",
+      cinfo_sub: "We are here to serve you",
+      cinfo_addr_label: "Address",
+      cinfo_phone_label: "Phone",
+      cinfo_email_label: "Email",
+      cinfo_hours_label: "Hours",
+      cinfo_days: "Monday to Sunday",
+      cinfo_quote: '"We also serve on Saturdays, Sundays, and Holidays."',
+      form_title: "Request Information",
+      form_sub: "Leave your details and we will get in touch with you.",
+      lbl_name: "Full name",
+      ph_name: "Your full name",
+      lbl_email: "Email address",
+      ph_email: "you@example.com",
+      lbl_phone: "Phone number",
+      ph_phone: "214-555-1234",
+      lbl_consent: "I agree to receive text messages from Bouton Real Estate, including appointment reminders, property updates, marketing messages, and occasional promotional offers. Message frequency varies. Message and data rates may apply. Consent is not a condition of purchasing any goods or services. You can reply STOP at any time to unsubscribe or HELP for assistance at 214-766-8878. By checking this box, I provide my prior express written consent to receive SMS messages from Bouton Real Estate at the phone number provided.",
+      btn_submit: "Submit",
+      btn_sending: "Sending...",
+      msg_success: "Thank you! Your message has been sent successfully.",
+      msg_error_api: "Something went wrong. Please try again.",
+      msg_error_net: "Unable to send your message. Please try again later.",
+      footer_desc: "Making the dream of homeownership a reality with honesty, integrity, and professionalism.",
+      fcol1_title: "Quick Links",
+      fcol2_title: "Services",
+      fsrv1: "Home Buying",
+      fsrv2: "Property Selling",
+      fsrv3: "Mortgage Loans",
+      fsrv4: "Credit Repair",
+      fsrv5: "Relocation (CA/MX to TX)",
+      fcol3_title: "Contact",
+      legal_title: "Legal Information",
+      copyright: '&copy; <span id="year"></span> Bouton Real Estate. All rights reserved.',
+      fineprint_es: "We do not discriminate on the basis of race, color, religion, sex, handicap, familial status, or national origin."
+    }
+  };
 
+  var currentLang = "es";
+  try {
+    var savedLang = localStorage.getItem("bouton_lang");
+    if (savedLang === "en" || savedLang === "es") currentLang = savedLang;
+  } catch (e) {}
+
+  var langToggle = document.getElementById("langToggle");
+  var langToggleMobile = document.getElementById("langToggleMobile");
+  var langToggleDrawer = document.getElementById("langToggleDrawer");
   var contactForm = document.getElementById("boutonContactForm");
   var smsConsent = document.getElementById("smsConsent");
   var submitButton = document.getElementById("formSubmitButton");
   var formResult = document.getElementById("formResult");
   var emailAddress = document.getElementById("emailAddress");
   var formReplyTo = document.getElementById("formReplyTo");
+  var isSubmitting = false;
+
+  function applyLanguage(lang) {
+    currentLang = lang === "en" ? "en" : "es";
+    var dict = translations[currentLang];
+    document.documentElement.lang = currentLang;
+    document.title = dict.pageTitle;
+
+    var metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute("content", dict.metaDesc);
+
+    document.querySelectorAll("[data-i18n]").forEach(function(el) {
+      var key = el.getAttribute("data-i18n");
+      if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+
+    document.querySelectorAll("[data-i18n-html]").forEach(function(el) {
+      var key = el.getAttribute("data-i18n-html");
+      if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(function(el) {
+      var key = el.getAttribute("data-i18n-placeholder");
+      if (dict[key] !== undefined) el.setAttribute("placeholder", dict[key]);
+    });
+
+    document.querySelectorAll("[data-i18n-alt]").forEach(function(el) {
+      var key = el.getAttribute("data-i18n-alt");
+      if (dict[key] !== undefined) el.setAttribute("alt", dict[key]);
+    });
+
+    if (langToggle) {
+      langToggle.textContent = dict.toggleBtn;
+      langToggle.setAttribute("aria-label", dict.toggleAria);
+    }
+    if (langToggleMobile) {
+      langToggleMobile.textContent = dict.toggleBtn;
+      langToggleMobile.setAttribute("aria-label", dict.toggleAria);
+    }
+    if (langToggleDrawer) {
+      langToggleDrawer.textContent = dict.mobile_lang;
+    }
+
+    var yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = currentYear;
+
+    if (submitButton) {
+      submitButton.textContent = isSubmitting ? dict.btn_sending : dict.btn_submit;
+    }
+
+    try {
+      localStorage.setItem("bouton_lang", currentLang);
+    } catch (e) {}
+  }
+
+  function handleLangSwitch() {
+    applyLanguage(currentLang === "es" ? "en" : "es");
+  }
+
+  if (langToggle) langToggle.addEventListener("click", handleLangSwitch);
+  if (langToggleMobile) langToggleMobile.addEventListener("click", handleLangSwitch);
+  if (langToggleDrawer) {
+    langToggleDrawer.addEventListener("click", function() {
+      handleLangSwitch();
+      navbar.classList.remove("menu-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  applyLanguage(currentLang);
+
+  /* ================= CONTACT FORM ================= */
 
   function updateSubmitButton(){
-    submitButton.disabled = !smsConsent.checked;
+    submitButton.disabled = isSubmitting || !smsConsent.checked;
   }
 
   smsConsent.addEventListener("change", updateSubmitButton);
 
   contactForm.addEventListener("submit", async function(event){
     event.preventDefault();
+    var dict = translations[currentLang];
 
     if(!contactForm.checkValidity()){
       contactForm.reportValidity();
@@ -724,8 +1005,9 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
       return;
     }
 
+    isSubmitting = true;
     submitButton.disabled = true;
-    submitButton.textContent = "Sending...";
+    submitButton.textContent = dict.btn_sending;
     formResult.className = "form-result";
     formResult.textContent = "";
 
@@ -744,19 +1026,20 @@ compra y/o venta de su propiedad, de principio a fin.</p></div>
 
       if(response.ok && data.success){
         formResult.className = "form-result success";
-        formResult.textContent = "Thank you! Your message has been sent successfully.";
+        formResult.textContent = dict.msg_success;
         contactForm.reset();
       }else{
         formResult.className = "form-result error";
-        formResult.textContent = data.message || "Something went wrong. Please try again.";
+        formResult.textContent = data.message || dict.msg_error_api;
       }
     }catch(error){
       console.error("Web3Forms error:",error);
       formResult.className = "form-result error";
-      formResult.textContent = "Unable to send your message. Please try again later.";
+      formResult.textContent = dict.msg_error_net;
     }
 
-    submitButton.textContent = "Submit";
+    isSubmitting = false;
+    submitButton.textContent = dict.btn_submit;
     updateSubmitButton();
   });
 
